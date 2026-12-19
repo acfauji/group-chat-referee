@@ -8,8 +8,8 @@ writes it to /output/entry.txt, the file the gate reads.
 import os
 
 REPLY = (
-    "Motion to adjourn carries. You've both been right about different "
-    "questions for twenty minutes. Snack table's open; no winner will be "
+    "Motion to adjourn carries. You've each been right about a different "
+    "question for twenty minutes. Snack table's open; no winner will be "
     "announced."
 )
 
